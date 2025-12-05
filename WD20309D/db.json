@@ -1,0 +1,208 @@
+{
+  "products": [
+    {
+      "id": "2",
+      "name": "MacBook Air M2 update ",
+      "price": 1300,
+      "sale_price": 1150,
+      "status": true,
+      "image": "https://cdn.pixabay.com/photo/2018/03/12/19/01/macbook-3213924_1280.jpg",
+      "category": "Laptop",
+      "rating": 4.8
+    },
+    {
+      "id": "3",
+      "name": "Samsung Galaxy S23 update",
+      "price": 10001,
+      "sale_price": 899,
+      "status": true,
+      "image": "https://cdn.pixabay.com/photo/2016/11/29/06/17/smartphone-1869510_1280.jpg",
+      "category": "Gaming",
+      "rating": 4.6
+    },
+    {
+      "id": "4",
+      "name": "iPhone 14 Pro",
+      "price": 1200,
+      "sale_price": 1100,
+      "status": true,
+      "image": "https://cdn.pixabay.com/photo/2017/09/16/18/46/iphone-2754825_1280.jpg",
+      "category": "Điện thoại",
+      "rating": 4.9
+    },
+    {
+      "id": "5",
+      "name": "Sony WH-1000XM5",
+      "price": 400,
+      "sale_price": 349,
+      "status": true,
+      "image": "https://cdn.pixabay.com/photo/2016/11/29/06/17/headphones-1868612_1280.jpg",
+      "category": "Âm thanh",
+      "rating": 4.7
+    },
+    {
+      "id": "6",
+      "name": "Bose SoundLink Revolve+",
+      "price": 299,
+      "sale_price": 249,
+      "status": true,
+      "image": "https://cdn.pixabay.com/photo/2016/06/07/17/21/speaker-1443459_1280.jpg",
+      "category": "Âm thanh",
+      "rating": 4.5
+    },
+    {
+      "id": "7",
+      "name": "Logitech MX Master 3S",
+      "price": 100,
+      "sale_price": 89,
+      "status": true,
+      "image": "https://cdn.pixabay.com/photo/2016/07/12/16/46/mouse-1516744_1280.jpg",
+      "category": "Phụ kiện",
+      "rating": 4.8
+    },
+    {
+      "id": "8",
+      "name": "Razer BlackWidow V4",
+      "price": 200,
+      "sale_price": 179,
+      "status": true,
+      "image": "https://cdn.pixabay.com/photo/2018/03/01/09/35/keyboard-3195744_1280.jpg",
+      "category": "Phụ kiện",
+      "rating": 4.7
+    },
+    {
+      "id": "9",
+      "name": "Samsung 32-inch 4K Monitor",
+      "price": 350,
+      "sale_price": 299,
+      "status": true,
+      "image": "https://cdn.pixabay.com/photo/2018/03/01/09/34/monitor-3195738_1280.jpg",
+      "category": "Màn hình",
+      "rating": 4.6
+    },
+    {
+      "id": "10",
+      "name": "Apple iPad Pro 12.9",
+      "price": 1100,
+      "sale_price": 999,
+      "status": true,
+      "image": "https://cdn.pixabay.com/photo/2017/02/05/16/27/ipad-2043666_1280.jpg",
+      "category": "Máy tính bảng",
+      "rating": 4.8
+    },
+    {
+      "id": "11",
+      "name": "Canon EOS R6",
+      "price": 2500,
+      "sale_price": 2299,
+      "status": true,
+      "image": "https://cdn.pixabay.com/photo/2016/11/22/19/22/camera-1850183_1280.jpg",
+      "category": "Máy ảnh",
+      "rating": 4.9
+    },
+    {
+      "id": "12",
+      "name": "Sony Alpha A7 III",
+      "price": 2000,
+      "sale_price": 1899,
+      "status": true,
+      "image": "https://cdn.pixabay.com/photo/2017/07/06/14/45/camera-2472475_1280.jpg",
+      "category": "Máy ảnh",
+      "rating": 4.7
+    },
+    {
+      "id": "13",
+      "name": "GoPro Hero 11",
+      "price": 500,
+      "sale_price": 449,
+      "status": true,
+      "image": "https://cdn.pixabay.com/photo/2018/01/30/18/28/action-camera-3118785_1280.jpg",
+      "category": "Máy ảnh",
+      "rating": 4.6
+    },
+    {
+      "id": "14",
+      "name": "PlayStation 5",
+      "price": 600,
+      "sale_price": 550,
+      "status": false,
+      "image": "https://cdn.pixabay.com/photo/2016/12/25/17/02/game-console-1933297_1280.jpg",
+      "category": "Gaming",
+      "rating": 4.9
+    },
+    {
+      "id": "15",
+      "name": "Xbox Series X",
+      "price": 500,
+      "sale_price": 479,
+      "status": true,
+      "image": "https://cdn.pixabay.com/photo/2020/07/10/17/52/controller-5393994_1280.jpg",
+      "category": "Gaming",
+      "rating": 4.8
+    },
+    {
+      "id": "16",
+      "name": "Nintendo Switch OLED",
+      "price": 350,
+      "sale_price": 329,
+      "status": true,
+      "image": "https://cdn.pixabay.com/photo/2018/03/02/17/41/game-console-3196845_1280.jpg",
+      "category": "Gaming",
+      "rating": 4.7
+    },
+    {
+      "id": "6209",
+      "name": "chinhpd5",
+      "price": 123,
+      "status": true,
+      "image": "https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_.jpg",
+      "category": "Máy tính bảng"
+    },
+    {
+      "id": "8f8a",
+      "name": "chinhpd5",
+      "price": 123,
+      "status": true,
+      "image": "https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_.jpg",
+      "category": "Phụ kiện"
+    },
+    {
+      "id": "2e50",
+      "name": "chinhpd5",
+      "price": 123,
+      "status": true,
+      "image": "https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_.jpg",
+      "category": "Âm thanh"
+    },
+    {
+      "id": "0d6c",
+      "name": "chinhpd5",
+      "price": 123,
+      "status": true,
+      "image": "https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_.jpg",
+      "category": "Máy ảnh"
+    }
+  ],
+  "users": [
+    {
+      "email": "demo@gmail.com",
+      "password": "$2a$10$S0bjAEuXZq9/Qq14Ib/z8ePVfTcIMaqUvLzzkZwWGfq3VpTOFz0F2",
+      "id": 1
+    },
+    {
+      "email": "demo2@gmail.com",
+      "password": "$2a$10$4Z0ZRyQ0DkBzfY7O7ZesVuAOQkUdmxgOYRuyCcqmZ/gNYohvNTYWK",
+      "id": 2
+    },
+    {
+      "email": "asd@gmail.com",
+      "password": "$2a$10$lpblk7uhlu33XXe0qWYP.OCh4PWtfTtANfyOJd.dlJhl5L3aEp6IW",
+      "id": 3
+    },
+    {
+      "email": "demo123@gmail.com",
+      "password": "$2a$10$aeRBQT4g4ol6v5ys2IrlyOekcCIIa8Z2nvHM.GbbfjhhGVx.nvDe2",
+      "id": 4
+    }
+  ]
+}
